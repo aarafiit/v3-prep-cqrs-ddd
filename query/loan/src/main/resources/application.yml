@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: loan-query-service
+
+  rabbitmq:
+    host: localhost
+    port: 5673
+    username: guest
+    password: guest
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/loandb
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  mq:
+    exchange: loans.exchange
+    queue: loan.query.queue
+    routing:
+      created: loan.created
+
+server:
+  port: 8082

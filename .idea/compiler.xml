@@ -8,9 +8,41 @@
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.38/57f8f5e02e92a30fd21b80cbd426a4172b5f8e29/lombok-1.18.38.jar" />
         </processorPath>
         <module name="v3-prep-cqrs-ddd.command.main" />
+        <module name="v3-prep-cqrs-ddd.query.loan.main" />
+        <module name="v3-prep-cqrs-ddd.query.main" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.30/f195ee86e6c896ea47a1d39defbe20eb59cd149d/lombok-1.18.30.jar" />
+        </processorPath>
+        <module name="v3-prep-cqrs-ddd.shared.main" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.38/57f8f5e02e92a30fd21b80cbd426a4172b5f8e29/lombok-1.18.38.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.mapstruct/mapstruct-processor/1.5.5.Final/897f6f115930b936287bef552bf5fe28cc64717d/mapstruct-processor-1.5.5.Final.jar" />
+        </processorPath>
         <module name="v3-prep-cqrs-ddd.command.loan.main" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel target="21" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="v3-prep-cqrs-ddd.command" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.command.loan" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.command.loan.main" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.command.loan.test" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.command.main" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.command.test" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.query" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.query.loan" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.query.loan.main" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.query.loan.test" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.query.main" options="-parameters" />
+      <module name="v3-prep-cqrs-ddd.query.test" options="-parameters" />
+    </option>
   </component>
 </project>

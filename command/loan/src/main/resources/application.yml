@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: loan-command-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/loandb
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  rabbitmq:
+    host: localhost
+    port: 5673
+    username: guest
+    password: guest
+
+server:
+  port: 8081
+
+springdoc:
+  api-docs:
+    enabled: true
+    info:
+      title: V3 multi-module Loan Command API
+      version: 1.0.0
+      description: Sample Loan Command API for demonstrating multi-module Spring Boot application with RabbitMQ and PostgreSQL
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+
+app:
+  mq:
+    exchange: loans.exchange
+    queue: loan.query.queue
+    routing:
+      created: loan.created

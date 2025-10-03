@@ -9,6 +9,8 @@
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/command" />
             <option value="$PROJECT_DIR$/command/loan" />
+            <option value="$PROJECT_DIR$/query" />
+            <option value="$PROJECT_DIR$/query/loan" />
             <option value="$PROJECT_DIR$/shared" />
           </set>
         </option>
