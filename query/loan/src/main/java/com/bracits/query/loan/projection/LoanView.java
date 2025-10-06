@@ -18,6 +18,7 @@ import java.util.UUID;
 @NoArgsConstructor
 @Table(name = "loan_view")
 public class LoanView extends BaseEntity<UUID> {
+
     @Id
     private UUID loanId;
 

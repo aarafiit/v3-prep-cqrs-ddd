@@ -41,3 +41,6 @@ app:
     queue: loan.query.queue
     routing:
       created: loan.created
+      approved: loan.approved
+      rejected: loan.rejected
+      disbursed: loan.disbursed

@@ -18,11 +18,47 @@ public class LoanEventPublisher {
     @Value("${app.mq.routing.created}")
     private String loanCreatedRouting;
 
-    public void publishLoanEvent(LoanCreatedEvent event) {
+    @Value("${app.mq.routing.approved}")
+    private String loanApprovedRouting;
+
+    @Value("${app.mq.routing.rejected}")
+    private String loanRejectedRouting;
+
+    @Value("${app.mq.routing.disbursed}")
+    private String loanDisbursedRouting;
+
+
+    public void publishLoanCreatedEvent(LoanCreatedEvent event) {
         rabbitTemplate.convertAndSend(
                 exchange,
                 loanCreatedRouting,
                 event
         );
     }
+
+    public void publishLoanApprovedEvent(LoanCreatedEvent event) {
+        rabbitTemplate.convertAndSend(
+                exchange,
+                "loan.approved",
+                event
+        );
+    }
+
+    public void publishLoanRejectedEvent(LoanCreatedEvent event) {
+        rabbitTemplate.convertAndSend(
+                exchange,
+                "loan.rejected",
+                event
+        );
+    }
+
+    public void publishLoanDisbursedEvent(LoanCreatedEvent event) {
+        rabbitTemplate.convertAndSend(
+                exchange,
+                "loan.disbursed",
+                event
+        );
+    }
+
+
 }
